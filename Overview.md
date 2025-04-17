@@ -1,1 +1,1 @@
-Welcome to the django-inventory_database wiki!
+Welcome to the Inventory Database Wiki!
