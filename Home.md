@@ -1,1 +1,1 @@
-Welcome to the Inventory Database Wiki!
+# Welcome to the Inventory Database Wiki
