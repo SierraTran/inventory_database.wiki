@@ -1,8 +1,6 @@
-# File Structure
-
 This page provides an overview of the main files and directories in the `django-inventory_database` project.
 
-## Top-Level Structure
+# Top-Level Structure
 
 ```
 django-inventory_database/
@@ -20,9 +18,9 @@ django-inventory_database/
 ├── deploy.bat / deploy.sh    # Scripts to run the application
 ```
 
-## Directory Details
+# Directory Details
 
-### `authentication/`
+## `authentication/`
 
 Contains code for user authentication and notification management. Typical files:
 
@@ -31,7 +29,7 @@ Contains code for user authentication and notification management. Typical files
 - `forms.py`: Forms for authentication.
 - `templates/authentication/`: HTML templates for authentication pages.
 
-### `inventory/`
+## `inventory/`
 
 Handles inventory items, requests, purchase orders, and related logic.
 
@@ -40,7 +38,7 @@ Handles inventory items, requests, purchase orders, and related logic.
 - `forms.py`: Forms for item management and importing/exporting data.
 - `templates/inventory/`: HTML templates for inventory pages.
 
-### `inventory_database/`
+## `inventory_database/`
 
 Project-level configuration.
 
@@ -48,23 +46,23 @@ Project-level configuration.
 - `urls.py`: URL routing for the project.
 - `wsgi.py`: WSGI entry point for deployment.
 
-### `staticfiles/`
+## `staticfiles/`
 
 Contains static assets (CSS, JS, images) collected for deployment. Not edited directly—managed by Django's `collectstatic`.
 
-### `.env`
+## `.env`
 
 Environment variables for sensitive settings (secret key, debug mode, allowed hosts). You will have to make this file.
 
-### `README.md`
+## `README.md`
 
 Comprehensive documentation for setup, usage, and contributing.
 
-### `requirements.txt`
+## `requirements.txt`
 
 Lists all required Python packages and their versions.
 
-### `deploy.bat` / `deploy.sh`
+## `deploy.bat` / `deploy.sh`
 
 Scripts to start the application on Windows or Unix-based systems.
 
